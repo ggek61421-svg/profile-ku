@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --lilac-light: #e6e6fa;
+            --lilac-medium: #d8bfd8;
+            --lilac-dark: #b19cd9;
+            --text-color: #5d4a66;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, var(--lilac-light), var(--lilac-medium), var(--lilac-dark));
+            background-attachment: fixed;
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Layout Container */
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 50px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 30px;
+            backdrop-filter: blur(10px);
+            padding: 40px 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        h1, h2 {
+            font-family: 'Pacifico', cursive;
+            color: #8e7cc3;
+            margin-bottom: 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* Biodata Table */
+        .bio-table {
+            width: 100%;
+            text-align: left;
+            margin-top: 10px;
+        }
+
+        .bio-table tr td {
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        /* Hobi Chips */
+        .hobi-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .hobi-item {
+            background: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .hobi-item:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        /* Contact Buttons */
+        .contact-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: white;
+            color: var(--lilac-dark);
+            text-decoration: none;
+            border-radius: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: var(--lilac-dark);
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <section id="home" data-aos="fade-up">
+            <img src="https://via.placeholder.com/150" alt="Foto Profil" class="profile-img">
+            <h1>Halo!</h1>
+            <p>Selamat datang di halaman profilku. Saya adalah seseorang yang ceria dan senang mempelajari hal-hal baru setiap hari!</p>
+        </section>
+
+        <section id="biodata" data-aos="fade-right">
+            <h2>🪻Biodata</h2>
+            <table class="bio-table">
+                <tr><td>Nama</td><td>: Dewa Ayu Putu Monik Martiani</td></tr>
+                <tr><td>Umur</td><td>: 17 Tahun</td></tr>
+                <tr><td>Kelas</td><td>: XI B1</td></tr>
+                <tr><td>Sekolah</td><td>: SMA Negeri 2 Mengwi</td></tr>
+            </table>
+        </section>
+
+        <section id="hobi" data-aos="fade-left">
+            <h2>💜Hobi</h2>
+            <div class="hobi-list">
+                <div class="hobi-item">🎬 Menonton film </div>
+                <div class="hobi-item">📚 Membaca Novel</div>
+                <div class="hobi-item">🎧 Musik</div>
+              
+            </div>
+        </section>
+
+        <section id="kontak" data-aos="zoom-in">
+            <h2>Hubungi Saya</h2>
+            <p>Mari berteman lebih dekat!</p>
+            <br>
+            <a href="https://www.instagram.com/dewayumonik?igsh=ODQ4dXRocXc2aG5h" class="contact-btn">Instagram</a>
+    
+        </section>
+
+        <footer>
+            &copy; 2024 Dibuat oleh monikk✨💜🪻
+        </footer>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false
+        });
+    </script>
+</body>
+</html>
